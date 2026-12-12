@@ -32,6 +32,10 @@ Thumbs.db
 # Data outputs (derived / large parquet files)
 data/processed/
 data/*.parquet/
+data/lastfm-1k/*.tar.gz
+data/lastfm-1k/*.tsv
+data/lastfm-1k/*.parquet
+data/lastfm-1k/lastfm-dataset-1K/
 # Not: spotify_tracks.csv (~20 MB) proje paylaşımları için isteğe bağlı olarak takip edilebilir veya
 # boyut nedeniyle dışarıda bırakılmak istenirse aşağıdaki satırın yorumu kaldırılabilir:
 # data/spotify_tracks.csv
