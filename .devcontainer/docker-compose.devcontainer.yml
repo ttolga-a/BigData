@@ -1,0 +1,16 @@
+services:
+  spark-dev:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    container_name: spotify-spark-dev
+    volumes:
+      - ..:/workspaces/BigData
+    command: sleep infinity
+    networks:
+      - spotify-network
+
+networks:
+  spotify-network:
+    name: spotify-network
+    external: true

@@ -1,0 +1,16 @@
+{
+  "name": "Spotify Big Data Development",
+  "dockerComposeFile": "docker-compose.devcontainer.yml",
+  "service": "spark-dev",
+  "workspaceFolder": "/workspaces/BigData",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter"
+      ]
+    }
+  },
+  "forwardPorts": [8888],
+  "postCreateCommand": "pip install ipykernel"
+}
