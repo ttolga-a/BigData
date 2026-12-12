@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Apache Spark
+spark-warehouse/
+metastore_db/
+derby.log
+tmp/
+checkpoints/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data outputs (derived / large parquet files)
+data/processed/
+data/*.parquet/
+# Not: spotify_tracks.csv (~20 MB) proje paylaşımları için isteğe bağlı olarak takip edilebilir veya
+# boyut nedeniyle dışarıda bırakılmak istenirse aşağıdaki satırın yorumu kaldırılabilir:
+# data/spotify_tracks.csv
