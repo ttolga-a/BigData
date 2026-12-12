@@ -1,0 +1,4 @@
+node_type,node_count,avg_degree,median_degree,p95_degree,max_degree
+track,34511,26.94,20,70,258
+artist,2998,11.51,3,49,238
+user,965,927.69,643,2774,9315
