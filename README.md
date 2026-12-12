@@ -17,7 +17,7 @@ BigData/
 │   ├── 01_preprocessing_mapreduce.ipynb           # Aşama 1: Veri Ön İşleme & RDD MapReduce
 │   ├── 02_mllib_popularity_prediction.ipynb       # Aşama 2: Spark MLlib Popülerlik Tahmini
 │   ├── 03_streaming_consumer.ipynb                # Aşama 3: Spark Structured Streaming Consumer
-│   ├── 04_spark_sql_analysis.ipynb                # Aşama 4: Spark SQL Sorgulama ve Analiz
+│   ├── 04_spark_sql.ipynb                         # Aşama 4: Spark SQL Sorgulama ve Analiz
 │   └── 05_graphframes_artist_collaboration.ipynb  # Aşama 5: GraphFrames Sanatçı İşbirliği Ağı
 ├── scripts/
 │   ├── docker-compose.yml                         # Apache Kafka + Zookeeper (Docker)
