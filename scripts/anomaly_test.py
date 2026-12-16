@@ -1,7 +1,8 @@
-import json
-import time
-from datetime import datetime
 from kafka import KafkaProducer
+from datetime import datetime
+import time
+import json
+print("DOSYA ÇALIŞMAYA BAŞLADI", flush=True)
 
 producer = KafkaProducer(
     bootstrap_servers="kafka:29092",
