@@ -1,21 +1,21 @@
 id,name,artist_name,genre,inDegree,total_plays
-tr_592919,Karma Police,Radiohead,alt-rock,257,3444
-tr_476654,Love Will Tear Us Apart,Boy Division,unknown,252,3585
-tr_821435,Such Great Heights,The Postal Service,unknown,248,3918
-tr_275977,Paranoid Android,Radiohead,alt-rock,245,2472
-tr_259687,Wonderwall,Oasis,rock,244,2437
-tr_914314,Teardrop,Massive Attack,electronic,228,2860
-tr_259219,Somebody Told Me,The Killers,alt-rock,224,2207
-tr_605452,Take Me Out,Franz Ferdinand,alt-rock,218,2258
-tr_931970,Rebellion (Lies),Arcade Fire,unknown,214,2969
-tr_252032,Creep,Radiohead,alt-rock,213,2551
-tr_363033,Starlight,Muse,unknown,204,2985
-tr_390412,No Surprises,Radiohead,alt-rock,204,2134
-tr_881359,Where Is My Mind?,Pixies,alt-rock,203,1916
-tr_746971,Smells Like Teen Spirit,Nirvana,alt-rock,202,2126
-tr_244010,Time Is Running Out,Muse,unknown,199,2866
-tr_60084,Banquet,Bloc Party,unknown,199,2823
-tr_138248,Seven Nation Army,The White Stripes,alt-rock,199,1918
-tr_808893,Come As You Are,Nirvana,alt-rock,199,1840
-tr_957005,Supermassive Black Hole,Muse,unknown,198,3398
-tr_861628,15 Step,Radiohead,alt-rock,197,2583
+tr_radiohead||karma police,Karma Police,Radiohead,alt-rock,257,3444
+tr_boy division||love will tear us apart,Love Will Tear Us Apart,Boy Division,unknown,252,3585
+tr_the postal service||such great heights,Such Great Heights,The Postal Service,unknown,248,3918
+tr_radiohead||paranoid android,Paranoid Android,Radiohead,alt-rock,245,2472
+tr_oasis||wonderwall,Wonderwall,Oasis,rock,244,2437
+tr_massive attack||teardrop,Teardrop,Massive Attack,electronic,228,2860
+tr_the killers||somebody told me,Somebody Told Me,The Killers,alt-rock,224,2207
+tr_franz ferdinand||take me out,Take Me Out,Franz Ferdinand,alt-rock,218,2258
+tr_arcade fire||rebellion (lies),Rebellion (Lies),Arcade Fire,unknown,214,2969
+tr_radiohead||creep,Creep,Radiohead,alt-rock,213,2551
+tr_pixies||where is my mind?,Where Is My Mind?,Pixies,alt-rock,208,1953
+tr_muse||starlight,Starlight,Muse,unknown,204,2985
+tr_radiohead||no surprises,No Surprises,Radiohead,alt-rock,204,2134
+tr_arctic monkeys||i bet you look good on the dancefloor,I Bet You Look Good On The Dancefloor,Arctic Monkeys,garage,203,2498
+tr_nirvana||smells like teen spirit,Smells Like Teen Spirit,Nirvana,alt-rock,202,2126
+tr_muse||time is running out,Time Is Running Out,Muse,unknown,199,2866
+tr_bloc party||banquet,Banquet,Bloc Party,unknown,199,2823
+tr_the white stripes||seven nation army,Seven Nation Army,The White Stripes,alt-rock,199,1918
+tr_nirvana||come as you are,Come As You Are,Nirvana,alt-rock,199,1840
+tr_muse||supermassive black hole,Supermassive Black Hole,Muse,unknown,198,3398
